@@ -18,10 +18,10 @@ In order to make new rules follow the steps below.
 ### Running
 1. Create a new gitignored folder or symbolic link to an existing folder in the solution folder. Use this folder to store and access a download of the [Data Pack Checker](https://github.com/Bertie2011/DataPackChecker/releases). This folder will later be referred to as **`<DPC>`**.
 2. Go to `Project` > `Properties` > `Build Events` > `Post-build event command line`, enter the following commands and make it only run if project output is updated:
-```Batchfile
-xcopy "$(TargetDir)\$(TargetName).dll" "..\<DPC>\Rules" /Y /D /I
-```
-> Note: The $(var) syntax is supported by Visual Studio and will work as-is. Only replace the `<DPC>`.
+    ```Batchfile
+    xcopy "$(TargetDir)\$(TargetName).dll" "..\<DPC>\Rules" /Y /D /I
+    ```
+    > Note: The $(var) syntax is supported by Visual Studio and will work as-is. Only replace the `<DPC>`.
 3. Create a data pack and a config file to test your rule, see [For Data Pack Creators](For-Data-Pack-Creators).
 4. Go to `Project` > `Properties` > `Debug` and configure as follows:
     * Select `Executable` in the `Launch` dropdown.
@@ -30,13 +30,13 @@ xcopy "$(TargetDir)\$(TargetName).dll" "..\<DPC>\Rules" /Y /D /I
     * Specify `-f ..\Arguments.txt` in `Application arguments`.
    > It is important to enter **relative paths**, since it will end up in version control and should work for any developer.
 5. Create a gitignored `Arguments.txt` file in the parent directory of `<DPC>`, which should be the solution folder. The arguments (single line) will be passed to the executable. A couple examples:
-```Batchfile
--o -l
--o -i <identifier>
--o -d "datapack" -c "config.json"
-```
-> Do not forget the **`-o/--keep-open`** switch. It keeps the process running after finishing, allowing you to see the results.  
+    ```Batchfile
+    -o -l
+    -o -i <identifier>
+    -o -d "datapack" -c "config.json"
+    ```
+    > Do not forget the **`-o/--keep-open`** switch. It keeps the process running after finishing, allowing you to see the results.  
 
 ### Publish & Update
-1. Simply publish the .dll files in the `bin/Release/netcoreapp3.1` folders of the projects after **building on Release**.
-2. To update to a new version of Data Pack Checker, simply overwrite the Shared.dll and Shared.xml files with a new version, fix any warnings/errors and re-publish.
+- To publish, simply share the .dll files belonging to the projects in the `<DPC>/Rules` folder after **building on Release**.
+- To update to a new version of Data Pack Checker, simply overwrite the Shared.dll and Shared.xml files with a new version, fix any warnings/errors and re-publish.
