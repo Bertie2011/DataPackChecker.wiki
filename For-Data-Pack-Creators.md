@@ -1,7 +1,7 @@
 1. Download the [Data Pack Checker](https://github.com/Bertie2011/DataPackChecker/releases)
 2. Download .dll files, which contain the actual rules. Place them in a Rules folder in the same folder as the executable.
    > **Note that a rule can do anything to your system, so do not download rule files of untrusted sources**.  
-   > Try the [rules repository](https://github.com/Bertie2011/DataPackCheckerRules) by the author of Data Pack Checker for recommended basic rules.
+   > Try the [rules repository](https://github.com/Bertie2011/DataPackCheckerRules) by the author of Data Pack Checker for recommended basic rules and a configuration file.
 3. Skip to the last step if you got given a config file.
 4. Read up on which rules are available by opening up a Console/Terminal window and running the software with the `--rule-list` (`-l`) and `--rule-info <identifier>` (`-i`) options.
 5. Create a config file (JSON), looking like this:
@@ -19,4 +19,5 @@
     }
 ]
 ```
-6. Run the checker with `--data-pack "<path to pack>" --config "<path to config>"` (or using `-d` and `-c` respectively) 
+6. Run the checker with `--data-pack "<path to pack>"` (`-d`) and `--config "<path to config>"` (`-c`).
+    > It's recommended to place those parameters in a text file and start the software with `--arguments-file "<relative path to file>"` (`-f`). That way your parameters can be saved for the next time you want to launch the program.
