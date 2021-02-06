@@ -1,5 +1,5 @@
 # Data Pack Checker
-![Banner](../../blob/main/.github/Banner.webp?raw=true)
+![Banner](../blob/main/.github/Banner.webp?raw=true)
 |--:|
 © _2021, Bertie2011_
 
