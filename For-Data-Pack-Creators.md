@@ -2,7 +2,8 @@ If you want to check your data pack with the Data Pack checker, follow the steps
 
 1. Download the [Data Pack Checker](https://github.com/Bertie2011/DataPackChecker/releases)
 2. Download .dll files, which contain the actual rules. Place them in a `Rules` folder in the same folder as the executable.
-   > **Note that a rule can do anything to your system, so do not download rule files of untrusted sources**.  
+   > **Note that a rule can do anything to your system, so do not download rule files of untrusted sources**.
+
    > Try the [rules repository](https://github.com/Bertie2011/DataPackCheckerRules) by the author of Data Pack Checker for recommended basic rules and a configuration file.
 3. If you didn't get given a configuration file or want to make your own:
     1. Read up on which rules are available by opening up a Console/Terminal window and running the software with the `--rule-list` (`-l`) and `--rule-info <identifier>` (`-i`) options.
