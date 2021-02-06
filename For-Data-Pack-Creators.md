@@ -1,4 +1,4 @@
-If you want to check your data pack with the Data Pack checker, follow the steps below.
+If you want to check your data pack with the Data Pack checker, follow the steps below. If you are unfamiliar with computers or the command line, view the step-by-step guide for [windows](./For-Data-Pack-Creators:-Windows).
 
 1. Download the [Data Pack Checker](https://github.com/Bertie2011/DataPackChecker/releases)
 2. Download .dll files, which contain the actual rules. Place them in a `Rules` folder in the same folder as the executable.
