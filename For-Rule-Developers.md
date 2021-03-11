@@ -27,15 +27,11 @@ In order to make new rules follow the steps below.
     * Select `Executable` in the `Launch` dropdown.
     * Specify `..\<DPC>\<executable>` in `Executable`
     * Specify `..\<DPC>` in `Working directory`
-    * Specify `-f ..\Arguments.txt` in `Application arguments`.
-   > It is important to enter **relative paths**, since it will end up in version control and should work for any developer.
-5. Create a gitignored `Arguments.txt` file in the parent directory of `<DPC>`, which should be the solution folder. The arguments (single line) will be passed to the executable. A couple examples:
-    ```Batchfile
-    -o -l
-    -o -i <identifier>
-    -o -d "datapack" -c "config.json"
-    ```
-    > Do not forget the **`-o/--keep-open`** switch. It keeps the process running after finishing, allowing you to see the results.  
+    * Specify any arguments for the Data Pack Checker in `Application arguments`.
+
+    > It is important to enter **relative paths**, since it will end up in version control and should work for any developer.
+
+    > Some arguments (like `-l/--rule-list`) cause the process to exit immediately after finishing. This means you won't be able to read the output before the window closes. Use `-t/--life-time await` to prevent this.
 
 ### Publish & Update
 - To publish, simply share the .dll files belonging to the projects in the `<DPC>/Rules` folder after **building on Release**.
