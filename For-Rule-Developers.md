@@ -31,7 +31,7 @@ In order to make new rules follow the steps below.
 
     > It is important to enter **relative paths**, since it will end up in version control and should work for any developer.
 
-    > Some arguments (like `-l/--rule-list`) cause the process to exit immediately after finishing. This means you won't be able to read the output before the window closes. Use `-t/--life-time await` to prevent this.
+    > Prevent repeated checking with `-t/--life-time await`. Do not use `once` as it will close the window before you get a chance to read the output.
 
 ### Publish & Update
 - To publish, simply share the .dll files belonging to the projects in the `<DPC>/Rules` folder after **building on Release**.
