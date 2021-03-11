@@ -23,4 +23,4 @@ If you want to check your data pack with the Data Pack checker, follow the steps
     ]
     ```
 4. Run the checker by double clicking the executable to start an interactive session.
-    > Run the checker from the command line with the `--help` argument for information on how to modify the behavior of the checker. For example, you can omit interaction by specifying a full path for `-d/--data-pack` or enable/disable repeat behavior with `-t/--life-time`
+    > Run the checker from the command line with the `--help` argument for information on how to modify the behavior of the checker. For example, you can omit interaction by specifying a full path for `-d/--data-pack` or enable/disable repeat behavior with `-t/--life-time`.
