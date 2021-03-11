@@ -5,4 +5,4 @@
 
 This project is a dynamic rule-based style checker CLI for Minecraft Data Packs.
 
-Have a look at the sidebar on the right for the contents of this wiki.
+### Have a look at the sidebar on the right for the contents of this wiki.
