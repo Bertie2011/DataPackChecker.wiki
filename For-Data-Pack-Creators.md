@@ -4,7 +4,7 @@ If you want to check your data pack with the Data Pack checker, follow the steps
 2. Download .dll files, which contain the actual rules. Place them in a `Rules` folder in the same folder as the executable.
    > **Note that a rule can do anything to your system, so do not download rule files of untrusted sources**.
 
-   > Try the [rules repository](https://github.com/Bertie2011/DataPackCheckerRules) by the author of Data Pack Checker for recommended basic rules and a configuration file.
+   > Communities, moderators or event organizers might specify which rules to use. If not, try the [rules repository](https://github.com/Bertie2011/DataPackCheckerRules) by the author of Data Pack Checker for recommended basic rules and a configuration file.
 3. If you didn't get given a configuration file or want to make your own:
     1. Read up on which rules are available by opening up a Console/Terminal window and running the software with the `--rule-list` (`-l`) and `--rule-info <identifier>` (`-i`) options.
     2. Create a config file (JSON), looking like this:
@@ -22,5 +22,5 @@ If you want to check your data pack with the Data Pack checker, follow the steps
         }
     ]
     ```
-4. Run the checker with `--data-pack "<path to pack>"` (`-d`) and `--config "<path to config>"` (`-c`).
-    > It's recommended to place those parameters in a text file and start the software with `--arguments-file "<relative path to file>"` (`-f`). That way your parameters can be saved for the next time you want to launch the program.
+4. Run the checker by double clicking the executable to start an interactive session.
+    > Run the checker from the command line with the `--help` argument for information on how to modify the behavior of the checker. For example, you can omit interaction by specifying a full path for `-d/--data-pack` or enable/disable repeat behavior with `-t/--life-time`
