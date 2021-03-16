@@ -1,4 +1,10 @@
-To get started using Data Pack Checker on Windows, follow the steps below. The steps will be describing a specific use case to provide you with the best instructions. If you are familiar with computers and the command line, visit the [general instructions](For-Data-Pack-Creators).
+_To get started using Data Pack Checker on Windows, follow the steps below. The steps will be describing a specific use case to provide you with the best instructions. If you are familiar with computers and the command line, visit the [general instructions](For-Data-Pack-Creators)._
+
+## A tutorial for using the Data Pack Checker with a Planet Minecraft event
+Click to play:  
+[![Thumb](https://img.youtube.com/vi/4-rDxpfKXaE/sddefault.jpg)](https://www.youtube.com/watch?v=4-rDxpfKXaE)
+
+## Example steps for using the Data Pack Checker for day-to-day use
 1. Go to the [Data Pack Checker Releases](https://github.com/Bertie2011/DataPackChecker/releases)
 2. Find the latest release and download `windows-x64.zip` under Assets.
     ![image](https://user-images.githubusercontent.com/44732286/107123529-4794fd00-689e-11eb-8d98-136401418e83.png)
