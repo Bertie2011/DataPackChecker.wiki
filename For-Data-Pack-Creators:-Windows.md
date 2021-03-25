@@ -16,5 +16,6 @@ Click to play:
    ---
    ![image](https://user-images.githubusercontent.com/44732286/107123737-7eb7de00-689f-11eb-801c-87e833d83d11.png)
 4. Write a configuration file (e.g. `config.json`). You can find a recommended config using the rules you just downloaded [here](https://github.com/Bertie2011/DataPackCheckerRules/blob/main/RecommendedConfig.json) or read about writing your own [here](For-Data-Pack-Creators).
-5. Run the checker by double clicking the executable to start an interactive session.
+5. Place the configuration file in the same folder as the data pack you want to check (usually the `datapacks` folder) or the same folder as the Data Pack Checker executable.
+6. Run the checker by double clicking the executable to start an interactive session.
    > Run the checker from the command line with the `--help` argument for information on how to modify the behavior of the checker. For example, you can omit interaction by specifying a full path for `-d/--data-pack` or enable/disable repeat behavior with `-t/--life-time`.
