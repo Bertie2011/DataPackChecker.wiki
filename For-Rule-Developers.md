@@ -13,11 +13,11 @@ In order to make new rules follow the steps below.
 
    > Note that each rule is executed in its own thread, so your code **must be thread-safe**. As a rule of thumb, your rule should be stateless. This means that your rule does not save any data and one run cannot be influenced by another run.
 
-   > The **identifier** that users will specify in their configuration consists of the fully qualified class name (`This.Is.The.Namespace.Rule1`).
+   > The **identifier** that users will specify in their configuration is the fully qualified class name (`This.Is.The.Namespace.Rule1`).
 
 ### Running
-1. Create a new gitignored folder or symbolic link to an existing folder in the solution folder. Use this folder to store and access a download of the [Data Pack Checker](https://github.com/Bertie2011/DataPackChecker/releases). This folder will later be referred to as **`<DPC>`**.
-2. Go to `Project` > `Properties` > `Build Events` > `Post-build event command line`, enter the following commands and make it only run if project output is updated:
+1. Create a new gitignored folder or symbolic link in the solution folder. Use this folder to store and access a download of the [Data Pack Checker](https://github.com/Bertie2011/DataPackChecker/releases). This folder will later be referred to as **`<DPC>`**.
+2. Go to `Project` > `Properties` > `Build Events` > `Post-build event command line`, enter the following command and make it only run if project output is updated:
     ```Batchfile
     xcopy "$(TargetDir)\$(TargetName).dll" "..\<DPC>\Rules" /Y /D /I
     ```
