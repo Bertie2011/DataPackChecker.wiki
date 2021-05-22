@@ -23,13 +23,14 @@ In order to make new rules follow the steps below.
     ```
     > Note: The $(var) syntax is supported by Visual Studio and will work as-is. Only replace the `<DPC>`.
 3. Create a data pack and a config file to test your rule, see [For Data Pack Creators](For-Data-Pack-Creators).
-4. Go to `Project` > `Properties` > `Debug` and configure as follows:
+4. Create a gitignored `.txt` file which will contain all arguments for the Data Pack Checker.
+5. Go to `Project` > `Properties` > `Debug` and configure as follows:
     * Select `Executable` in the `Launch` dropdown.
     * Specify `..\<DPC>\<executable>` in `Executable`
+    * Specify `-f "<path_to_arguments>.txt"` in `Application arguments`.
     * Specify `..\<DPC>` in `Working directory`
-    * Specify any arguments for the Data Pack Checker in `Application arguments`.
 
-    > It is important to enter **relative paths**, since it will end up in version control and should work for any developer.
+    > It is important to enter **relative paths** and **not specify any other arguments** in `Application arguments`, since these launch settings will end up in version control and should work for any developer.
 
     > Prevent repeated checking with `-t/--life-time await`. Do not use `once` as it will close the window before you get a chance to read the output.
 
